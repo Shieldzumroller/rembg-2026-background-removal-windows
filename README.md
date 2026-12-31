@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="Rembg 2026 logo" width="96"></p>
 <h1 align="center">Rembg 2026</h1>
 <p align="center">Open-source AI background remover for Windows: cut subjects out of photos from the command line, a local browser UI, a Python library or an HTTP API</p>
+<p align="center"><b>Rembg 2026 2.0.100 — free download for Windows 10 and Windows 11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-MIT-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -174,6 +175,14 @@ Local models run offline once downloaded; setup and the first model download nee
 Both were taken locally from the official Gradio interface served by rembg 2.0.100 with rembg s on port 7000. The first shows the default bria-rmbg model cutting out examples/car-1.jpg from the project repository; the second shows examples/anime-girl-1.jpg processed in the same interface. The sidebar labels, model name and sliders are the real defaults of the 2.0.100 web UI.
 
 </details>
+
+<details>
+<summary>Where can I download Rembg 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the Rembg 2026 2.0.100 offline installer guide for Windows 10 and Windows 11 (x64) with system requirements, screenshots and FAQ. Keywords: rembg 2026 free download, rembg 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 
