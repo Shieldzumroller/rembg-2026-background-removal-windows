@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_rembg-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_rembg-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Rembg is an open-source background removal tool by Daniel Gatis, released under the MIT license. The repository at github.com/danielgatis/rembg was created on 10 August 2020, on 30 December 2026 it showed 26,498 stars and 2,637 forks, was last pushed the same day and is not archived. Release v2.0.100 was published on 30 December 2026 and ships three Windows installers: rembg-cli-cpu-installer.exe at 122 MB, rembg-cli-cpu-installer-arm64.exe at 108.7 MB and rembg-cli-gpu-installer.exe at 244.9 MB. On PyPI the same version requires Python 3.12 or newer, below 4.0. The release notes list a numba requirement that supports NumPy 2.5 and a report for an incomplete frame in the rembg b subcommand.
@@ -27,7 +27,7 @@ Under the hood it runs ONNX segmentation models. The default is bria-rmbg, BRIA 
 ![Rembg 2.0.100 Gradio web interface processing an anime illustration with bria-rmbg, alpha matting, threshold and erosion sliders visible and the cutout shown in the Output panel](screenshots/rembg-2026-1.jpg)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_rembg-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_rembg-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -189,7 +189,7 @@ Use the download button on this page — it opens the Rembg 2026 2.0.100 offline
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_rembg-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_rembg-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Credits
